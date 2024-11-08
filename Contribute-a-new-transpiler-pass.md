@@ -1,5 +1,5 @@
 _This the guide to follow if you'd like to contribute a new transpiler pass to be added to our official `UCCDefault1` transpiler.  
-If you just want to implement a pass for your own testing, you can refer to the **Implementing the new pass in the codebase** section after reading **The basics**_ 
+If you just want to implement a pass for your own testing, you can refer to the [Implementing the new pass in the codebase](https://github.com/unitaryfund/ucc/wiki/Contribute-a-new-transpiler-pass/_edit#implementing-the-new-pass-in-the-codebase) section after reviewing [The basics](https://github.com/unitaryfund/ucc/wiki/Contribute-a-new-transpiler-pass/#the-basics)._
 
 Have you discovered a cool new way to do circuit optimization? A faster way to analyze gate commutation? Great!
 We call these **transpiler passes**: methods that transform a quantum circuit into a logically equivalent circuit with fewer operations.
