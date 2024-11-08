@@ -1,4 +1,5 @@
-_This the guide to follow if you'd like to contribute a new transpiler pass to be added to our official `UCCDefault1` transpiler._ 
+_This the guide to follow if you'd like to contribute a new transpiler pass to be added to our official `UCCDefault1` transpiler.  
+If you just want to implement a pass for your own testing, you can refer to the **Implementing the new pass in the codebase** section after reading **The basics**_ 
 
 Have you discovered a cool new way to do circuit optimization? A faster way to analyze gate commutation? Great!
 We call these **transpiler passes**: methods that transform a quantum circuit into a logically equivalent circuit with fewer operations.
@@ -23,7 +24,7 @@ We (the maintainers) will review your proposal and let you know if we think it's
 ### Implementing the new pass in the codebase
 If your technique is performing as expected, hooray! It's time to test it out in the codebase. 
 1. Create a new development branch (if you haven't already) to work in: `git checkout -b new-branch-name`
-2. Create a custom transpiler pass in the [transpiler_passes](https://github.com/unitaryfund/ucc/tree/main/ucc/transpiler_passes) directory. Because the UCC transpiler uses the same data structures Qiskit's, you can follow their [guide](https://docs.quantum.ibm.com/guides/custom-transpiler-pass) to implement a custom transpiler pass in UCC. Or if you are modifying an existing pass, make the edits in 
+2. Create a custom transpiler pass in the [transpiler_passes](https://github.com/unitaryfund/ucc/tree/main/ucc/transpiler_passes) directory. Because the UCC transpiler uses the same data structures Qiskit's, you can follow their [guide](https://docs.quantum.ibm.com/guides/custom-transpiler-pass) to implement a custom transpiler pass in UCC. Or if you are modifying an existing pass, make the edits in the corresponding Python file.
 3. Add it to the [transpiler_passes/__init__.py](https://github.com/unitaryfund/ucc/blob/main/ucc/transpiler_passes/__init__.py)
 4. Add it to the `[UCCDefault1](https://github.com/unitaryfund/ucc/blob/main/ucc/transpilers/ucc_defaults.py)` class. 
 5. Add a [unit test](https://aws.amazon.com/what-is/unit-testing/) to make sure the code is functioning as you expect. Hint: you can use your test circuits from the previous stage and implement them in the [transpiler_passes/tests](https://github.com/unitaryfund/ucc/tree/main/ucc/transpiler_passes/tests) directory.
