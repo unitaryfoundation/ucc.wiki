@@ -29,8 +29,8 @@ If your technique is performing as expected, hooray! It's time to test it out in
 5. Add a [unit test](https://aws.amazon.com/what-is/unit-testing/) to make sure the code is functioning as you expect. Hint: you can use your test circuits from the previous stage and implement them in the [transpiler_passes/tests](https://github.com/unitaryfund/ucc/tree/main/ucc/transpiler_passes/tests) directory.
 6. Run `pytest` in your terminal in the top level directory of ucc and ensure everything passes.
 
-### Meeting the acceptance criteria to be added to [UCCDefault1](https://github.com/unitaryfund/ucc/blob/main/ucc/transpilers/ucc_defaults.py) 
-At last, we must decide whether to include this new pass our our default compilation routine! 
+### Meeting the acceptance criteria
+...to be added to [UCCDefault1](https://github.com/unitaryfund/ucc/blob/main/ucc/transpilers/ucc_defaults.py). At last, we must decide whether to include this new pass our our default compilation routine! 
 1. Run our [UCC benchmarks](https://github.com/unitaryfund/ucc/blob/main/benchmarks/run_ucc_benchmarks.ipynb)
 2. Analyze the performance of your pass:  
     a. What is the average reduction in compiled 2 qubit gate count?  
