@@ -1,4 +1,4 @@
-# UCC H2 2025 — Planning & Priorities
+# UCC H2 2025 Priorities
 
 These are high-level themes and focus areas for July–December 2025. Not a commitment to deliver every item and priorities may shift as resourcing and findings evolve.  
 
