@@ -53,7 +53,7 @@ Make the effects of passes obvious, keep compile times reasonable, and broaden c
 
 **What we’ll do**
 - Expand benchmarks: correlated noise models, placement/layout, dynamic circuits.
-- Continuously tech debt and stabilize HW-aware API interfaces. 
+- Regular maintenance and bug fixes. 
 - Prototype hardware specification format and use in HW-aware initiative and benchmarks
 
 **What success looks like (H2)**
