@@ -53,10 +53,8 @@ Make the effects of passes obvious, keep compile times reasonable, and broaden c
 
 **What we’ll do**
 - Expand benchmarks: correlated noise models, placement/layout, dynamic circuits.
-- Tackle tech debt and stabilize core APIs. **<-- let's be more specific here**
-- Prototype hardware characterization format and use in HW-aware initiative and benchmarks
-
-**<-- Are we focusing on characterization (i.e. an active process we initiate on HW) or specification (a set of metrics the HW vendor agrees to regularly update?**
+- Continuously tech debt and stabilize HW-aware API interfaces. 
+- Prototype hardware specification format and use in HW-aware initiative and benchmarks
 
 **What success looks like (H2)**
 - Benchmark suite includes noise/layout/dynamic cases; compile-time overhead tracked and within acceptable bounds
